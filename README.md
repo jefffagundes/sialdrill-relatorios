@@ -11,7 +11,8 @@ Nova interface de conferência fotográfica em React + Vite.
 
 ## Principais recursos
 - Painel com total de imóveis, fotos, conferidas e pendentes.
-- Conferência individual: fotografia ampliada à esquerda e campos do imóvel à direita.
+- Conferência individual: campos de legenda editáveis acima da fotografia, com visualização ampliada abaixo.
+- Edição direta da legenda: endereço, número, rede de gás, distância e lado; alterações atualizam o cadastro e são utilizadas na tabela e no PDF.
 - Navegação entre fotografias, indicadores de conferência e revisão em tabela.
 - Paridade automática: número par = Par; número ímpar = Ímpar. A classificação pode ser ajustada manualmente.
 - Importação de múltiplas fotografias e associação em ordem aos imóveis sem foto; conferir cada associação antes de exportar.
